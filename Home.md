@@ -1,4 +1,4 @@
-# Submission status:
+# Submission status
 - [Node](https://github.com/adamatti/rinha-de-backend-2024-q1/tree/solucao/node): submitted
 - [Bun](https://github.com/adamatti/rinha-de-backend-2024-q1/tree/solucao/bun): not submitted
   - Blockers
